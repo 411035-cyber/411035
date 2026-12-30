@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Alex Chen 的數位設計與開發作品集。" />
+    <title>Alex Chen — Digital Creator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <header class="nav-wrap">
+      <nav class="nav" aria-label="主要導覽">
+        <a class="brand" href="#top" aria-label="回到頁首">
+          <span class="brand-mark">AC</span>
+          <span>Alex Chen</span>
+        </a>
+        <div class="nav-links">
+          <a class="active" href="#work">Work</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <button class="cart-button" id="cartButton" type="button" aria-label="開啟專案清單">
+          <span>Project list</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> Available for freelance</p>
+          <h1>Creating digital<br />experiences that<br /><em>feel alive.</em></h1>
+          <div class="hero-footer">
+            <p>I’m Alex, an independent designer &amp; developer building thoughtful products for ambitious teams.</p>
+            <a class="circle-link" href="#work" aria-label="瀏覽作品">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7" /></svg>
+            </a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="抽象數位藝術">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="core"><span>AC</span></div>
+          <p class="visual-label label-one">Design</p>
+          <p class="visual-label label-two">Code</p>
+          <p class="visual-label label-three">Motion</p>
+        </div>
+      </section>
+
+      <section class="work-section" id="work">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Selected work / 2023—2026</p>
+            <h2>Featured projects</h2>
+          </div>
+          <div class="filters" role="group" aria-label="篩選作品">
+            <button class="filter active" type="button" data-filter="all">All</button>
+            <button class="filter" type="button" data-filter="brand">Brand</button>
+            <button class="filter" type="button" data-filter="product">Product</button>
+            <button class="filter" type="button" data-filter="motion">Motion</button>
+          </div>
+        </div>
+
+        <div class="project-grid" id="projectGrid">
+          <article class="project-card project-large" data-category="product">
+            <div class="project-art art-orbit">
+              <div class="mock-window">
+                <div class="mock-top"><i></i><i></i><i></i></div>
+                <div class="mock-content">
+                  <div class="mock-sidebar"></div>
+                  <div class="mock-main">
+                    <span class="mock-pill"></span>
+                    <div class="mock-chart">
+                      <b></b><b></b><b></b><b></b><b></b><b></b><b></b>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <button class="add-button" type="button" data-id="nexa" data-name="Nexa Analytics" data-type="Digital product" aria-label="將 Nexa Analytics 加入專案清單">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
+              </button>
+            </div>
+            <div class="project-info">
+              <div><h3>Nexa Analytics</h3><p>Digital product · 2026</p></div>
+              <span class="project-number">01</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="brand">
+            <div class="project-art art-arc">
+              <div class="arc-mark">
+                <span>A</span>
+                <div class="arc-ring"></div>
+              </div>
+              <button class="add-button" type="button" data-id="arc" data-name="Arc Identity" data-type="Brand system" aria-label="將 Arc Identity 加入專案清單">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
+              </button>
+            </div>
+            <div class="project-info">
+              <div><h3>Arc Identity</h3><p>Brand system · 2025</p></div>
+              <span class="project-number">02</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="motion">
+            <div class="project-art art-flow">
+              <div class="flow-sphere"></div>
+              <div class="flow-lines"><i></i><i></i><i></i><i></i></div>
+              <button class="add-button" type="button" data-id="aura" data-name="Aura Motion" data-type="Art direction" aria-label="將 Aura Motion 加入專案清單">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
+              </button>
+            </div>
+            <div class="project-info">
+              <div><h3>Aura Motion</h3><p>Art direction · 2025</p></div>
+              <span class="project-number">03</span>
+            </div>
+          </article>
+
+          <article class="project-card project-wide" data-category="brand product">
+            <div class="project-art art-studio">
+              <div class="studio-card card-back"></div>
+              <div class="studio-card card-front">
+                <span>FORM</span>
+                <small>STUDIO / 24</small>
+              </div>
+              <button class="add-button" type="button" data-id="form" data-name="Form Studio" data-type="Web &amp; identity" aria-label="將 Form Studio 加入專案清單">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
+              </button>
+            </div>
+            <div class="project-info">
+              <div><h3>Form Studio</h3><p>Web &amp; identity · 2024</p></div>
+              <span class="project-number">04</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="about-section" id="about">
+        <p class="section-kicker">About</p>
+        <div class="about-grid">
+          <h2>Strategy-led,<br />detail obsessed.</h2>
+          <div class="about-copy">
+            <p>我結合策略、視覺與程式，把複雜資訊變成清晰、好用且令人記憶的數位體驗。</p>
+            <div class="stats">
+              <div><strong>8+</strong><span>Years experience</span></div>
+              <div><strong>42</strong><span>Projects shipped</span></div>
+              <div><strong>12</strong><span>Design awards</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <p class="section-kicker">Have a project in mind?</p>
+        <a href="mailto:hello@alexchen.design">Let’s work together <span>↗</span></a>
+      </section>
+    </main>
+
+    <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="專案清單">
+      <div class="cart-header">
+        <div><p>Project shortlist</p><span id="cartSummary">0 projects</span></div>
+        <button class="close-button" id="closeCart" type="button" aria-label="關閉專案清單">×</button>
+      </div>
+      <div class="cart-items" id="cartItems">
+        <div class="empty-cart">
+          <span>＋</span>
+          <p>No projects yet</p>
+          <small>Add a project to build your shortlist.</small>
+        </div>
+      </div>
+      <a class="cart-contact" href="mailto:hello@alexchen.design">Send enquiry <span>↗</span></a>
+    </aside>
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
